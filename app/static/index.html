@@ -120,8 +120,8 @@
      data-callback="handleGoogleLogin">
 </div>
 <div class="g_id_signin" data-type="standard" style="margin: 12px 24px;"></div>
-<div id="loginStatus" style="font-size: 13px; color: var(--muted); margin: 0 24px 8px; display: flex; align-items: center;"></div>
-<button id="logoutBtn" onclick="handleLogout()" style="display: none; margin: 0 24px 8px; background: transparent; color: var(--muted); border: 1px solid var(--border); border-radius: 12px; padding: 4px 10px; font-size: 12px; font-family: inherit; cursor: pointer;">Log out</button>
+<div id="loginStatus" style="position: fixed; left: 24px; bottom: 40px; font-size: 13px; color: var(--muted); display: flex; align-items: center; z-index: 10;"></div>
+<button id="logoutBtn" onclick="handleLogout()" style="display: none; position: fixed; top: 16px; right: 24px; background: #fff; color: #000; border: none; border-radius: 999px; padding: 5px 16px; font-size: 12px; font-weight: 600; font-family: inherit; cursor: pointer; z-index: 10;">Log out</button>
   <div id="log"></div>
   <div id="composer">
     <div id="row">

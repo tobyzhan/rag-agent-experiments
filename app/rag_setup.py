@@ -63,7 +63,7 @@ summary_indices = {
         [load_pdf_as_document(os.path.join(DOCS_DIR, "synergizing_reasonsing_llm.pdf"))]
     ),
 }
-summary_engines = {k: v.as_query_engine(response_mode="compact") for k, v in summary_indices.items()}
+summary_engines = {k: v.as_query_engine(response_mode="simple_summarize") for k, v in summary_indices.items()}
 
 
 def query_document(question: str) -> str:

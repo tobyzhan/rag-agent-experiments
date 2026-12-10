@@ -1,8 +1,8 @@
 # RAG Practice
 
-**Live app:** [ragagent.fly.dev](https://ragagent.fly.dev/)
-
 Experiments building Retrieval-Augmented Generation (RAG) pipelines with [LlamaIndex](https://www.llamaindex.ai/), plus a deployable chatbot built on top of them. The chatbot can answer questions about two research papers, check the weather, search the web, and it remembers things about you across visits and devices, not just within one chat.
+
+![Demo: login, a factual question, a whole-document summary, and memory persisting across a session reload](docs/rag_chatbot_demo.gif)
 
 ## Layout
 

@@ -2,9 +2,13 @@
 
 Experiments building Retrieval-Augmented Generation (RAG) pipelines with [LlamaIndex](https://www.llamaindex.ai/), plus a deployable chatbot built on top of them. The chatbot can answer questions about two research papers, check the weather, search the web, and it remembers things about you across visits and devices, not just within one chat.
 
-[![Watch the demo on YouTube: introducing myself, a live weather lookup, a summary of the ReAct paper, and the chatbot remembering me after the window is closed and reopened](https://img.youtube.com/vi/QUAN3KRVrqw/maxresdefault.jpg)](https://youtu.be/QUAN3KRVrqw)
 
-▶️ [Watch the demo on YouTube](https://youtu.be/QUAN3KRVrqw): I introduce myself ("my name is Toby and I like the Lakers"), ask for the weather in San Diego (live `get_weather` tool), and ask for a summary of the ReAct paper (`summarize_reasoning_paper`). Then I close the window, reopen it, and ask what my name is. The chatbot still remembers me.
+
+https://github.com/user-attachments/assets/76b2d2b6-0851-4287-925d-36865e9c8c85
+
+
+
+I introduce myself ("my name is Toby and I like the Lakers"), ask for the weather in San Diego (live `get_weather` tool), and ask for a summary of the ReAct paper (`summarize_reasoning_paper`). Then I close the window, reopen it, and ask what my name is. The chatbot still remembers me.
 
 ## Layout
 

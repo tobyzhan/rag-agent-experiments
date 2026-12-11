@@ -27,7 +27,7 @@ STORAGE_DIR = os.path.join(DATA_DIR, "storage_chatbot")
 DOCS_DIR = "./knowledge_base"   # source PDFs ship with the image, not on the volume
 
 Settings.llm = Groq(model="openai/gpt-oss-20b", api_key=utils.get_groq_api_key())
-Settings.embed_model = HuggingFaceEmbedding(model_name="BAAI/bge-small-en-v1.5")
+Settings.embed_model = HuggingFaceEmbedding(model_name="BAAI/bge-small-en-v1.5", device="cpu")
 
 from app.memory_setup import recall_past_conversation  # after Settings are configured
 
